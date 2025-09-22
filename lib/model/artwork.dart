@@ -1,0 +1,13 @@
+abstract class Artwork {
+  final String imageUrl;
+  final String title;
+  final String description;
+  final String price;
+
+  const Artwork({
+    required this.imageUrl,
+    required this.title,
+    required this.description,
+    required this.price,
+  });
+}
